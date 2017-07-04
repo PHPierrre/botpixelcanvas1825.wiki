@@ -1,4 +1,4 @@
-#Position des centres par continent de Pixelcanvas.io
+## Position des centres par continent de Pixelcanvas.io
 
 | Continent          | Tag       | Position  |
 | ------------- |:-------------:| -----:|
