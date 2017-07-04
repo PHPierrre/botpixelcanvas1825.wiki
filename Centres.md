@@ -9,4 +9,4 @@ Position des centres par continent de Pixelcanvas.io
 | Afrique   | ??     | 1732,1000 |
 | Océanie  | ??     | -1732,1000 |
 
-`https://mlpol.net/mlpol/archive/src/1495307971761.png`
+![](https://mlpol.net/mlpol/archive/src/1495307971761.png)
