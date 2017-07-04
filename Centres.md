@@ -4,3 +4,7 @@ Position des centres par continent de Pixelcanvas.io
 | ------------- |:-------------:| -----:|
 | Europe     | EU |0,2000 |
 | Amérique du Nord    | NA     | -1732,-1000 |
+| Asie centrale    | ??     | 0,-2000 |
+| Amérique du sud   | ??     | 1732,-1000 |
+| Afrique   | ??     | 1732,1000 |
+| Océanie  | ??     | -1732,1000 |
