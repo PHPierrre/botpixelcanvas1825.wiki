@@ -1,4 +1,4 @@
-## Position de JVC
+## Positions de JVC
 | Nom          | Coordonnées       | Url |
 | ------------- |:-------------:| ----------:|
 | Centre Européen     | 0,2000 | [lien](http://pixelcanvas.io/@0,2000) |
@@ -7,7 +7,7 @@
 | Ancien Drapeau Brésilien (New FR Flag) | 200,-400 | [lien](http://pixelcanvas.io/@200,-400) |
 | Larmes Brésiliennes | 402,-684 | [lien](http://pixelcanvas.io/@402,-684) |
 
-## Lieux Important : 
+## Lieux Importants : 
 | Nom          | Coordonnées       | Url |
 | ------------- |:-------------:| ----------:|
 | Drapeau Turc     | 0,-2000 | [lien](http://pixelcanvas.io/@0,-2000) |
