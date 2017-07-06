@@ -4,3 +4,12 @@
 | QG JVC    | 1825,1825     | [lien](http://pixelcanvas.io/@1825,1825) |
 | Drapeaux Européens | 4142,785 | [lien](http://pixelcanvas.io/@4142,785) |
 | Ancien Drapeau Brésilien | 200,-400 | [lien](http://pixelcanvas.io/@200,-400) |
+
+Lieux Important : 
+| Nom          | Coordonnées       | Url
+| ------------- |:-------------:| ----------:|
+| Drapeau Turc     | 0,-2000 | [lien](http://pixelcanvas.io/@0,-2000) |
+| Centre    | 0,0     | [lien](http://pixelcanvas.io/@0,0) |
+| Logo Koreus | 370,900 | [lien](http://pixelcanvas.io/@370,900) |
+| Nouveau Drapeau Brésilien | 1670,-970 | [lien](http://pixelcanvas.io/@1670,-970) |
+
