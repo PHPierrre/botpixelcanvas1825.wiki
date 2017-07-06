@@ -15,4 +15,6 @@
 | Logo Koreus | 370,900 | [lien](http://pixelcanvas.io/@370,900) |
 | Nouveau Drapeau Brésilien | 1670,-970 | [lien](http://pixelcanvas.io/@1670,-970) |
 | Drapeau Roumain | -549,4723 | [lien](http://pixelcanvas.io/@-549,4723) |
+| MLP | -500,650 | [lien](http://pixelcanvas.io/@-500,650) |
+| 4chan | 200,400 | [lien](http://pixelcanvas.io/@200,400) |
 
