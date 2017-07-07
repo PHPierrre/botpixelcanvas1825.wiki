@@ -1,1 +1,5 @@
-Welcome to the botpixelcanvas1825 wiki!
+* [Les centres](https://github.com/PHPierrre/botpixelcanvas1825/wiki/Centres)
+* [ID Couleurs](https://github.com/PHPierrre/botpixelcanvas1825/wiki/Couleurs)
+* [Les centres](https://github.com/PHPierrre/botpixelcanvas1825/wiki/Centres)
+* [API PixelCanvas](https://github.com/PHPierrre/botpixelcanvas1825/wiki/Méthodes-disponibles)
+* [Les positions du 18-25](https://github.com/PHPierrre/botpixelcanvas1825/wiki/Positions-du-18-25)
