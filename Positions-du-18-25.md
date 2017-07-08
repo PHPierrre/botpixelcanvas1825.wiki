@@ -7,6 +7,8 @@
 | Ancien Drapeau Brésilien (New FR Flag) | 200,-400 | [lien](http://pixelcanvas.io/@200,-400) |
 | Larmes Brésiliennes | 402,-684 | [lien](http://pixelcanvas.io/@402,-684) |
 
+Plans : [lien](https://imgur.com/a/LWliw)
+
 ## Lieux Importants : 
 | Nom          | Coordonnées       | Url |
 | ------------- |:-------------:| ----------:|
