@@ -3,7 +3,7 @@
 | ------------- |:-------------:| ----------:|
 | Centre Européen     | 0,2000 | [lien](http://pixelcanvas.io/@0,2000) |
 | QG JVC    | 1825,1825     | [lien](http://pixelcanvas.io/@1825,1825) |
-| Drapeaux Européens | 4142,785 | [lien](http://pixelcanvas.io/@4142,785) |
+| Drapeaux Européens (Abandonné) | 4142,785 | [lien](http://pixelcanvas.io/@4142,785) |
 | Ancien Drapeau Brésilien (New FR Flag) | 200,-400 | [lien](http://pixelcanvas.io/@200,-400) |
 | Larmes Brésiliennes | 402,-684 | [lien](http://pixelcanvas.io/@402,-684) |
 
